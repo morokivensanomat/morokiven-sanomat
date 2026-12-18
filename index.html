@@ -3,41 +3,29 @@
 <title>Morokiven sanomat</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eee;color:#111}
-.top{background:#111;color:#fff;padding:8px 14px;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-header{background:#e30613;color:#fff;text-align:center;padding:22px 12px 16px}
-h1{margin:0;font-size:clamp(42px,10vw,76px);font-style:italic;letter-spacing:-3px;text-transform:uppercase}
-.slogan{font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:13px}
-nav{background:#fff;border-bottom:3px solid #e30613;display:flex;gap:18px;overflow:auto;padding:12px 16px;font-weight:bold;text-transform:uppercase;white-space:nowrap}
-main{max-width:1050px;margin:auto;padding:16px;display:grid;grid-template-columns:2fr 1fr;gap:16px}
-.card,.side{background:#fff;padding:18px;margin-bottom:16px;box-shadow:0 1px 4px #0002}
-.tag{display:inline-block;background:#e30613;color:#fff;font-weight:bold;padding:4px 8px;text-transform:uppercase;font-size:12px}
-.tag.yellow{background:#ffd200;color:#111}.tag.blue{background:#0057b8}
-h2{font-size:clamp(34px,7vw,58px);line-height:.95;margin:12px 0;letter-spacing:-1.5px}
-h3{font-size:28px;line-height:1.05;margin:10px 0}h4{margin:0 0 12px;text-transform:uppercase;border-bottom:3px solid #e30613;padding-bottom:8px}
-p{font-size:18px;line-height:1.45}.lead{font-size:22px;font-weight:bold}
-button{font:inherit;font-weight:bold;background:#ffd200;border:0;padding:13px 18px;cursor:pointer;text-transform:uppercase}
-.weather{font-size:17px;line-height:1.6}.temp{font-size:52px;font-weight:bold}
-.list{margin:0;padding-left:22px;font-size:17px;line-height:1.7}
-footer{max-width:1050px;margin:auto;padding:0 16px 30px;color:#555;font-size:13px}
-@media(max-width:760px){main{grid-template-columns:1fr}}
+.top{background:#111;color:#fff;padding:7px 12px;font-size:13px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{background:#e30613;color:#fff;text-align:center;padding:18px 10px 12px}
+h1{margin:0;font-size:clamp(38px,9vw,64px);font-style:italic;letter-spacing:-2px;text-transform:uppercase}
+.slogan{font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+main{max-width:820px;margin:auto;padding:14px}
+article{background:#fff;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px #0002}
+.tag{display:inline-block;background:#e30613;color:#fff;font-weight:bold;padding:3px 7px;text-transform:uppercase;font-size:11px}
+.tag.y{background:#ffd200;color:#111}.tag.b{background:#0057b8}.tag.g{background:#178a3c}
+h2{font-size:clamp(30px,7vw,48px);line-height:.98;margin:10px 0;letter-spacing:-1px}
+h3{font-size:25px;line-height:1.05;margin:8px 0}
+p{font-size:17px;line-height:1.45;margin:8px 0}.lead{font-size:20px;font-weight:bold}
+button{font:inherit;font-weight:bold;background:#ffd200;border:0;padding:12px 16px;cursor:pointer;text-transform:uppercase;width:100%}
+footer{max-width:820px;margin:auto;padding:0 14px 26px;color:#555;font-size:13px}
 </style></head><body>
-<div class="top"><span>Perjantai 18.12.2026</span><span>Vantaa 2 °C · pilvistä · tuuli 14 km/h</span><span>Kaikki jutut keksittyjä</span></div>
-<header><h1>Morokiven sanomat</h1><div class="slogan">Sumeliuksen elämää – ilman turhaa totuutta</div></header>
-<nav><span>Etusivu</span><span>Sumelius</span><span>Sää</span><span>Urheilu</span><span>Viihde</span><span>Morokivi</span></nav>
-<main>
-<section id="stories">
-<article class="card"><span class="tag">Juuri nyt</span><h2>Sumelius voitti oman varjonsa juoksukilpailussa – varjo vaatii uusintaa!</h2><p class="lead">Maaliin saapui ensin Sumelius, sitten hänen hengästynyt varjonsa.</p><p>Kilpailun tuomari ei löytynyt, joten voitto julistettiin yksimielisesti. Varjon valitus käsitellään heti, kun aurinko taas paistaa.</p></article>
-<article class="card"><span class="tag yellow">Kahvidraama</span><h3>Kahvinkeitin alkoi totella vain Sumeliusta</h3><p>Asiantuntijat epäilevät syynä olevan vuosien yhteistyö. Keitin kieltäytyi kommentoimasta ennen ensimmäistä kuppia.</p></article>
-<article class="card"><span class="tag blue">Kadonnut ja löytynyt</span><h3>Sumelius löysi kadonneen sukan – toinen sukka edelleen kateissa</h3><p>Löytö tehtiin pesukoneen vierestä. Tutkimukset jatkuvat, mutta toivoa ei ole menetetty.</p></article>
+<div class="top"><span>Perjantai 18.12.2026</span><span>Vantaa 2 °C · pilvistä</span><span>Kaikki jutut keksittyjä</span></div>
+<header><h1>Morokiven sanomat</h1><div class="slogan">Sumelius · 6–7 · ei muuta</div></header>
+<main id="stories">
+<article><span class="tag">Tuusniemi</span><h2>Sarjakakkaaja iski taas Tuusniemen uimahalliin – Sumelius jo 6–7. kerta tällä viikolla!</h2><p class="lead">Allas tyhjennettiin, kellukkeet kerättiin ja Sumelius nähtiin poistumassa pyyhe olalla kuin mitään ei olisi tapahtunut.</p><p><strong>Morokiven sanomat haastatteli uimahallin henkilökuntaa (haastattelu on tekaistu):</strong></p><p>– Emme enää kysy, tapahtuuko se. Kysymme vain, onko tämä kuudes vai seitsemäs kerta, uinninvalvoja huokaa.</p><p>– Sumelius väittää harjoittelevansa kelluntaa. Me väitämme muuta, kassan työntekijä sanoo.</p><p>– Jos hän tulee huomenna, laitamme altaan reunalle kyltin: ”6–7. kerta ei ole ennätys, se on ongelma”, siivooja toteaa.</p><p>Sumelius ei kommentoinut, mutta nosti kädet ilmaan ja sanoi vain: ”Kuus-seiska.”</p></article>
+<article><span class="tag y">6–7</span><h3>Sumelius laski sormensa: tulos 6–7, asiantuntijat ymmällään</h3><p>Uusintalaskenta antoi saman tuloksen. Sumelius julisti itsensä matematiikan mestariksi.</p></article>
+<article><span class="tag b">Meemi</span><h3>Sumelius sanoi ”67” – koko Morokivi hiljeni</h3><p>Kukaan ei tiennyt, mitä se tarkoittaa. Kaikki nyökkäsivät silti vakavina.</p></article>
+<article><span class="tag b">Sää · Vantaa</span><h3>2 °C, pilvistä</h3><p>Tuntuu kuin −2 °C. Tuuli etelästä 14 km/h, kosteus 96 %. Huomenna räntää ja lunta, noin 2 °C.</p></article>
 <button onclick="shuffle()">Arvo jutut uudelleen</button>
-</section>
-<aside>
-<div class="side weather"><h4>Sää · Vantaa</h4><div class="temp">2 °C</div>Pilvistä, tuntuu kuin −2 °C<br>Tuuli etelästä 14 km/h<br>Kosteus 96 %<br>Aurinko nousee 9.22, laskee 15.10<br><strong>Huomenna:</strong> räntää ja lunta, noin 2 °C.</div>
-<div class="side"><h4>Luetyimmat</h4><ol class="list"><li>Sumeliuksen varjo vaatii uusintaa</li><li>Kahvinkeitin valitsi puolensa</li><li>Sukkamysteeri syvenee</li></ol></div>
-<div class="side"><h4>Päivän Morokivi</h4><p>”Jos kahvi on loppu, päivä ei ole vielä alkanut.”</p></div>
-<div class="side"><h4>Nimipäivä</h4><p>Morokiven toimitus onnittelee kaikkia, joilla on tänään hyvä päivä.</p></div>
-</aside>
 </main>
-<footer>Morokiven sanomat on huumorilehti. Kaikki Sumelius-jutut ovat keksittyjä. Säätieto päivitetty 18.12.2026.</footer>
+<footer>Morokiven sanomat on huumorilehti. Kaikki Sumelius-jutut ja haastattelut ovat keksittyjä.</footer>
 <script>function shuffle(){const b=document.getElementById('stories'),btn=b.querySelector('button');[...b.querySelectorAll('article')].sort(()=>Math.random()-.5).forEach(e=>b.insertBefore(e,btn))}</script>
 </body></html>
