@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morokiven sanomat</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eee;color:#111}
+.top{background:#111;color:#fff;padding:8px 14px;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:#e30613;color:#fff;text-align:center;padding:22px 12px 16px}
+h1{margin:0;font-size:clamp(42px,10vw,76px);font-style:italic;letter-spacing:-3px;text-transform:uppercase}
+.slogan{font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:13px}
+nav{background:#fff;border-bottom:3px solid #e30613;display:flex;gap:18px;overflow:auto;padding:12px 16px;font-weight:bold;text-transform:uppercase;white-space:nowrap}
+main{max-width:1050px;margin:auto;padding:16px;display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.card,.side{background:#fff;padding:18px;margin-bottom:16px;box-shadow:0 1px 4px #0002}
+.tag{display:inline-block;background:#e30613;color:#fff;font-weight:bold;padding:4px 8px;text-transform:uppercase;font-size:12px}
+.tag.yellow{background:#ffd200;color:#111}.tag.blue{background:#0057b8}
+h2{font-size:clamp(34px,7vw,58px);line-height:.95;margin:12px 0;letter-spacing:-1.5px}
+h3{font-size:28px;line-height:1.05;margin:10px 0}h4{margin:0 0 12px;text-transform:uppercase;border-bottom:3px solid #e30613;padding-bottom:8px}
+p{font-size:18px;line-height:1.45}.lead{font-size:22px;font-weight:bold}
+button{font:inherit;font-weight:bold;background:#ffd200;border:0;padding:13px 18px;cursor:pointer;text-transform:uppercase}
+.weather{font-size:17px;line-height:1.6}.temp{font-size:52px;font-weight:bold}
+.list{margin:0;padding-left:22px;font-size:17px;line-height:1.7}
+footer{max-width:1050px;margin:auto;padding:0 16px 30px;color:#555;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top"><span>Perjantai 18.12.2026</span><span>Vantaa 2 °C · pilvistä · tuuli 14 km/h</span><span>Kaikki jutut keksittyjä</span></div>
+<header><h1>Morokiven sanomat</h1><div class="slogan">Sumeliuksen elämää – ilman turhaa totuutta</div></header>
+<nav><span>Etusivu</span><span>Sumelius</span><span>Sää</span><span>Urheilu</span><span>Viihde</span><span>Morokivi</span></nav>
+<main>
+<section id="stories">
+<article class="card"><span class="tag">Juuri nyt</span><h2>Sumelius voitti oman varjonsa juoksukilpailussa – varjo vaatii uusintaa!</h2><p class="lead">Maaliin saapui ensin Sumelius, sitten hänen hengästynyt varjonsa.</p><p>Kilpailun tuomari ei löytynyt, joten voitto julistettiin yksimielisesti. Varjon valitus käsitellään heti, kun aurinko taas paistaa.</p></article>
+<article class="card"><span class="tag yellow">Kahvidraama</span><h3>Kahvinkeitin alkoi totella vain Sumeliusta</h3><p>Asiantuntijat epäilevät syynä olevan vuosien yhteistyö. Keitin kieltäytyi kommentoimasta ennen ensimmäistä kuppia.</p></article>
+<article class="card"><span class="tag blue">Kadonnut ja löytynyt</span><h3>Sumelius löysi kadonneen sukan – toinen sukka edelleen kateissa</h3><p>Löytö tehtiin pesukoneen vierestä. Tutkimukset jatkuvat, mutta toivoa ei ole menetetty.</p></article>
+<button onclick="shuffle()">Arvo jutut uudelleen</button>
+</section>
+<aside>
+<div class="side weather"><h4>Sää · Vantaa</h4><div class="temp">2 °C</div>Pilvistä, tuntuu kuin −2 °C<br>Tuuli etelästä 14 km/h<br>Kosteus 96 %<br>Aurinko nousee 9.22, laskee 15.10<br><strong>Huomenna:</strong> räntää ja lunta, noin 2 °C.</div>
+<div class="side"><h4>Luetyimmat</h4><ol class="list"><li>Sumeliuksen varjo vaatii uusintaa</li><li>Kahvinkeitin valitsi puolensa</li><li>Sukkamysteeri syvenee</li></ol></div>
+<div class="side"><h4>Päivän Morokivi</h4><p>”Jos kahvi on loppu, päivä ei ole vielä alkanut.”</p></div>
+<div class="side"><h4>Nimipäivä</h4><p>Morokiven toimitus onnittelee kaikkia, joilla on tänään hyvä päivä.</p></div>
+</aside>
+</main>
+<footer>Morokiven sanomat on huumorilehti. Kaikki Sumelius-jutut ovat keksittyjä. Säätieto päivitetty 18.12.2026.</footer>
+<script>function shuffle(){const b=document.getElementById('stories'),btn=b.querySelector('button');[...b.querySelectorAll('article')].sort(()=>Math.random()-.5).forEach(e=>b.insertBefore(e,btn))}</script>
+</body></html>
