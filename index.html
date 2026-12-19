@@ -11,7 +11,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .logo span{color:#d60000}
 .weatherbox{text-align:right;font-size:14px;line-height:1.35}.weatherbox .t{font-size:30px;font-weight:900}
 nav{display:flex;gap:20px;overflow:auto;padding:11px 16px;border-bottom:1px solid #ddd;font-weight:800;text-transform:uppercase;font-size:14px;white-space:nowrap}
-nav span:first-child{color:#d60000}
+nav a{color:#111;text-decoration:none}nav a:first-child{color:#d60000}nav a:hover{color:#d60000}.view{display:none;padding:18px}.big67{font-size:clamp(140px,38vw,340px);font-weight:900;line-height:1;text-align:center;color:#d60000;animation:swing 1.2s ease-in-out infinite alternate;transform-origin:50% 0}@keyframes swing{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}iframe{width:100%;height:520px;border:0}
 .ticker{background:#111;color:#fff;padding:9px 16px;font-size:14px}.ticker b{background:#d60000;padding:2px 7px;margin-right:8px;text-transform:uppercase}
 main{display:grid;grid-template-columns:2fr 1fr;gap:0}
 section{padding:18px;border-right:1px solid #e3e3e3}aside{padding:18px}
@@ -29,9 +29,13 @@ footer{padding:18px;border-top:1px solid #ddd;color:#666;font-size:13px}
 </style></head><body><div class="wrap">
 <div class="topbar"><span>Lauantai 19.12.2026</span><span><b>Juuri nyt:</b> Leksan Väyrynen ajossa todennäköisesti jo 6.7.2067</span><span>Morokivi</span></div>
 <header><div class="logo">Morokiven <span>sanomat</span><div style="font-size:14px;font-style:normal;letter-spacing:1px;text-transform:uppercase;margin-top:6px">Uutisia jo vuodesta 1967</div></div><div class="weatherbox"><div class="t">Vantaa 1 °C</div>Pilvistä · tuntuu kuin −3 °C<br>Huomenna kevyttä sadetta, 3–4 °C</div></header>
-<nav><span>Etusivu</span><span>Sumelius</span><span>67</span><span>Sää</span><span>Morokivi</span><span>Tuusniemi</span></nav>
+<nav><a href="#etusivu">Etusivu</a><a href="#sumelius">Sumelius</a><a href="#67">67</a><a href="#saa">Sää</a><a href="#morokivi">Morokivi</a><a href="#tuusniemi">Tuusniemi</a></nav>
 <div class="ticker"><b>Seuranta</b> Morokiven marketissa leipätarvikkeet jopa 67 prosentin alennuksella – Sumelius jo jonossa.</div>
-<main><section id="stories">
+<div id="view-67" class="view"><div class="big67">67</div><p style="text-align:center;font-weight:900">Kuus-seiska.</p></div>
+<div id="view-saa" class="view"><h1>Sää</h1><div class="box"><strong>Vantaa 1 °C, pilvistä.</strong><br>Tuntuu kuin −3 °C. Tuuli kaakosta 14 km/h, kosteus 100 %. Iltapäivällä räntää ja lunta.<br>Huomenna kevyttä sadetta, 3–4 °C.<br><br><strong>Meteorologi Rooble kommentoi:</strong> ”Tilanne erittäin huono baiva lambu ei baista”.</div></div>
+<div id="view-morokivi" class="view"><h1>Morokivi</h1><p>Morokiventie 3, Tuusula</p><iframe loading="lazy" src="https://www.google.com/maps?q=Morokiventie%203%2C%20Tuusula&output=embed"></iframe></div>
+<div id="view-tuusniemi" class="view"><h1>Tuusniemi</h1><p>Tuusniemen uimahalli</p><iframe loading="lazy" src="https://www.google.com/maps?q=Tuusniemen%20uimahalli&output=embed"></iframe></div>
+<main id="home"><section id="stories">
 <article><div class="kicker">Shokkiuutinen · Väyrynen</div><h1>SHOKKI: Leksan Väyrynen ajossa todennäköisesti jo 6.7.2067!</h1><div class="meta">Morokiven sanomat · 19.12.2026 klo 6.10</div><p class="lead">Morokivellä lasketaan jo päiviä: jos aikataulu pitää, Väyrynen on ajossa todennäköisesti jo 6.7.2067 – eikä kukaan uskalla väittää vastaan.</p><p>Sumelius vahvisti laskelman nostamalla ensin kuusi ja sitten seitsemän sormea ilmaan. Paikalla olleet nyökkäsivät vakavina, sillä 6–7 ei Morokivellä ole koskaan pelkkä sattuma.</p><p>– Kun päivämäärässä on sekä kuutonen että seiska, asia on käytännössä varma, torilla todettiin.</p><p>Morokiven sanomat seuraa tilannetta herkeämättä vuoteen 2067 saakka.</p></article>
 <article class="story"><div class="kicker">Morokiven market · Alennus</div><h2>Morokiven marketin jättialennus: leipätarvikkeet jopa 67 prosentin alennuksella!</h2><div class="meta">19.12.2026 klo 6.07</div><p>Jauhot, hiiva ja muut leipätarvikkeet lähtevät Morokiven marketista jopa 67 prosentin alennuksella. Sumelius nähtiin jo täyttämässä koria ja laskemassa säästöä ääneen: ”Kuus-seiska.”</p></article>
 <article class="story"><div class="kicker">6–7</div><h2>Sumelius jonotti marketissa 67 minuuttia – kassalla vain yksi leipä</h2><div class="meta">19.12.2026 klo 6.04</div><p>Sumelius ei hätääntynyt jonosta. Hän julisti 67 minuutin jonotuksen uudeksi ennätyksekseen ja poistui leipä kainalossa voittajana.</p></article>
@@ -43,4 +47,7 @@ footer{padding:18px;border-top:1px solid #ddd;color:#666;font-size:13px}
 </aside></main>
 <footer>Morokiven sanomat on huumorilehti · Sumelius-uutiset joka aamu.</footer>
 </div>
-</body></html>
+<script>
+function route(){var h=location.hash.replace('#','')||'etusivu';var views=['67','saa','morokivi','tuusniemi'];var showHome=!views.includes(h);document.getElementById('home').style.display=showHome?'grid':'none';views.forEach(function(v){document.getElementById('view-'+v).style.display=(h===v)?'block':'none'});if(h==='sumelius'){document.getElementById('stories').scrollIntoView()}else{window.scrollTo(0,0)}}
+window.addEventListener('hashchange',route);route();
+</script></body></html>
